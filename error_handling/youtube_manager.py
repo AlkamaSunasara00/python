@@ -6,7 +6,6 @@ def load_data():
     try:
         with open(videos_file,"r") as file:
             test = json.load(file)
-            print(type(test))
             return test
     except FileNotFoundError:
         return []
