@@ -19,7 +19,7 @@ def main():
         username, country = username_api()
         print(f"Username:{username} \nCountry:{country}")
     except Exception as e:
-        print(str(e))
+        print(str(e))  
 
 
 if __name__ == "__main__":
